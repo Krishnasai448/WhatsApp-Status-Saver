@@ -1,0 +1,2 @@
+-keep class com.statusvault.app.** { *; }
+-dontwarn kotlin.coroutines.**
