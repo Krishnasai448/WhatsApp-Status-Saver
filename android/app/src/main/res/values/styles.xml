@@ -6,4 +6,5 @@
     <style name="NormalTheme" parent="@android:style/Theme.Black.NoTitleBar">
         <item name="android:windowBackground">?android:colorBackground</item>
     </style>
+     <color name="surface_dark">#0E1116</color>
 </resources>
